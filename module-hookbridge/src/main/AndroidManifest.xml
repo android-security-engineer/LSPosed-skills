@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:label="HookBridge"
+        android:allowBackup="false"
+        android:supportsRtl="true">
+
+        <!-- 现代 libxposed 模块标记。识别逻辑见 daemon 的 LSPosedService.java:136:
+             metaData.containsKey("xposedminversion") || isModernModules(applicationInfo) -->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="100" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="AI 驱动的通用动态 Hook 桥:通过 MCP 让 AI Agent 运行时下发 hook、dump 参数/返回值/堆栈、改写返回值。scope 请在 LSPosed manager 中自行勾选目标 app。" />
+
+    </application>
+
+</manifest>
